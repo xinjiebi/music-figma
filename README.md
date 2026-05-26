@@ -1,6 +1,6 @@
 # music-figma
 
-一个 Claude Code skill：在 **OPPO ColorOS 17 音乐业务 Figma UIKit** 文件中，用一句中文描述自动搭建音乐 App 的真组件实例页面（首页 / 设置 / 播放器 / 歌单 / 榜单 / 搜索 / 我的 等）。
+一个 Claude Code skill：在 ** 音乐业务 Figma UIKit** 文件中，用一句中文描述自动搭建音乐 App 的真组件实例页面（首页 / 设置 / 播放器 / 歌单 / 榜单 / 搜索 / 我的 等）。
 
 > 核心原则：**所有 UI 区域优先走真组件实例化，不手搭**。
 
