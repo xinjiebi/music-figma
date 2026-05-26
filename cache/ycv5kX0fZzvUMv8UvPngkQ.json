@@ -1,0 +1,184 @@
+{
+  "fileKey": "ycv5kX0fZzvUMv8UvPngkQ",
+  "fileName": "OS 17.0 UIKit-AI",
+  "scannedAt": "2026-05-25",
+  "note": "基线 cache:已验证的核心组件 + 关键 App bar/AI/音乐业务组件。未列入的组件用 scripts/refresh-components.js 增量扫描其所在 page,然后 merge 进本文件。",
+  "iconsCacheFile": "ycv5kX0fZzvUMv8UvPngkQ-icons.json",
+  "pagesByName": {
+    "视觉风格 Visual styles": "19901:22227",
+    "组件目录 Components": "146597:146026",
+    "AI": "398928:112175",
+    "音乐业务组件": "403101:23623",
+    "App bar 标题栏": "398928:112174",
+    "Tab bar 标签栏": "398928:112177",
+    "Search bar 搜索栏": "398928:112176",
+    "Bottom navigation bar 底部导航栏": "398928:112178",
+    "Side navigation 侧边导航": "398928:112179",
+    "页签栏": "398928:112180",
+    "Lists 列表": "398928:112181",
+    "Dialogs 弹窗": "398928:112183",
+    "Panels 面板": "398928:112184",
+    "Buttons 按钮": "398928:112185",
+    "FAB 浮动按钮": "399238:5546",
+    "Segmented buttons 分段按钮": "398928:112186",
+    "Menus 菜单": "398928:112187",
+    "Toolbars 工具栏": "398928:112189",
+    "Floating tool bar 文本选择菜单": "398928:112188",
+    "Radio button 单选": "398928:112190",
+    "Checkbox 复选框": "398928:112191",
+    "Switch 开关": "398928:112192",
+    "Icon control 图标操作": "398928:112193",
+    "Chips 纸片": "398928:112194",
+    "Stepper 步进器": "398928:112196",
+    "Sliders 滑动条": "398928:112198",
+    "Pickers 选择器": "398928:112197",
+    "Text fields 输入框": "398928:112195",
+    "Badges 红点提示": "398928:112200",
+    "Tags 标签": "398928:112201",
+    "Bubble tips 气泡提示": "398928:112202",
+    "嵌入式提示": "398928:112203",
+    "Snackbar 底部提示": "398928:112204",
+    "Ads push 运营提示": "398928:112205",
+    "Scroll bar 滚动条": "398928:112209",
+    "Index 索引": "398928:112208",
+    "Page indicator 分页符": "398928:112207",
+    "Loading & progress 加载和进度": "398928:112206",
+    "锁屏密码": "398928:112199",
+    "场景组件 Scenarios": "89094:43260",
+    "业务组件 & 规范": "270003:85011",
+    "图标": "224034:198835"
+  },
+  "componentsByName": {
+    "Primary app bar": {
+      "id": "300682:90781", "type": "COMPONENT_SET", "page": "App bar 标题栏", "size": "400x1030",
+      "variants": {"上滑状态": ["Off","On"], "编辑状态": ["Off","On"], "操作图标": ["Off","On"], "分段按钮": ["Off","On"]},
+      "default": "上滑状态=Off, 编辑状态=Off, 操作图标=On, 分段按钮=Off",
+      "variantIds": {
+        "上滑状态=Off, 编辑状态=Off, 操作图标=On, 分段按钮=Off": "300682:90774",
+        "上滑状态=Off, 编辑状态=Off, 操作图标=Off, 分段按钮=Off": "300682:90782",
+        "上滑状态=Off, 编辑状态=On, 操作图标=Off, 分段按钮=Off": "300682:90962",
+        "上滑状态=Off, 编辑状态=Off, 操作图标=On, 分段按钮=On": "300682:91078",
+        "上滑状态=Off, 编辑状态=Off, 操作图标=Off, 分段按钮=On": "300682:91115",
+        "上滑状态=On, 编辑状态=Off, 操作图标=On, 分段按钮=Off": "300682:91178",
+        "上滑状态=On, 编辑状态=Off, 操作图标=Off, 分段按钮=Off": "300682:91165",
+        "上滑状态=On, 编辑状态=On, 操作图标=Off, 分段按钮=Off": "300682:91014",
+        "上滑状态=On, 编辑状态=Off, 操作图标=On, 分段按钮=On": "300682:90813",
+        "上滑状态=On, 编辑状态=Off, 操作图标=Off, 分段按钮=On": "300682:91127"
+      }
+    },
+    "Secondary app bar": {
+      "id": "300759:105200", "type": "COMPONENT_SET", "page": "App bar 标题栏", "size": "400x736",
+      "variants": {"导航区 Leading": ["On","Off"], "工具区 Center": ["Off","On"], "通用区 Trailing": ["On","Off"]},
+      "default": "导航区 Leading=On, 工具区 Center=Off, 通用区 Trailing=Off",
+      "variantIds": {
+        "导航区 Leading=On, 工具区 Center=Off, 通用区 Trailing=Off": "300759:105416",
+        "导航区 Leading=On, 工具区 Center=Off, 通用区 Trailing=On": "300759:105193",
+        "导航区 Leading=On, 工具区 Center=On, 通用区 Trailing=On": "300759:105370",
+        "导航区 Leading=On, 工具区 Center=On, 通用区 Trailing=Off": "300759:105201",
+        "导航区 Leading=Off, 工具区 Center=Off, 通用区 Trailing=Off": "300759:105268",
+        "导航区 Leading=Off, 工具区 Center=Off, 通用区 Trailing=On": "300759:108124",
+        "导航区 Leading=Off, 工具区 Center=On, 通用区 Trailing=On": "300759:105236",
+        "导航区 Leading=Off, 工具区 Center=On, 通用区 Trailing=Off": "300759:105442"
+      }
+    },
+    "分组列表 Grouped list": {
+      "id": "205941:188594", "type": "COMPONENT_SET", "page": "Lists 列表", "size": "360x64",
+      "variants": {"位置 Position": ["顶部 Top","中间 Middle","底部 Bottom","独立 Single"], "状态 State": ["可用 Enabled","悬停态 Hovered","聚焦态 Focused","按压态 Pressed","不可用 Disabled"]},
+      "default": "位置 Position=顶部 Top, 状态 State=可用 Enabled",
+      "nestedSlots": {
+        ".分组列表 Grouped list": {"图片类型 Image type": "无 None | 图标 Icon 24 | 图标 Icon 32 | 头像 Avatar 36 | 图标 Icon 36 | 图标 Icon 50 | 拖拽排序"},
+        ".图标 Icon 24": {"swapKey": "Instance#231753:12", "swapValue": "<icon node id from icon-cache>"},
+        ".列表文字 List text": {"描述 Description#38:1": "true|false (显隐副标题)"},
+        ".附加操作 Trailing": {"附加 Trailing": "箭头 | 状态赋值 | 状态赋值 + 单箭头 | 状态赋值 + 双箭头 | 展开折叠 | 图标 | 单选 | 多选 | 开关 | 按钮 | 进度按钮 | 文字按钮 | 步进器 | 双图标 | 增删"}
+      },
+      "textNodes": {"标题 Title": "TEXT,主标题"}
+    },
+    "底部导航栏 Bottom navigation bar": {
+      "id": "146597:148345", "type": "COMPONENT_SET", "page": "Bottom navigation bar 底部导航栏", "size": "360x104",
+      "variants": {"FAB": ["Off","On"], "选项数量": ["2","3","4","5"]}
+    },
+    "listTag": {
+      "id": "403122:36055", "type": "COMPONENT_SET", "page": "音乐业务组件", "size": "70x132",
+      "variants": {"type": ["primary","quaternary","secondary","tertiary"]},
+      "default": "type=primary",
+      "variantIds": {"type=primary": "403122:36056", "type=quaternary": "403122:36059", "type=tertiary": "403122:36062", "type=secondary": "403122:36065"}
+    },
+    "songList": {
+      "id": "403122:36068", "type": "COMPONENT_SET", "page": "音乐业务组件", "size": "360x66-72",
+      "variants": {"Property 1": ["base","baseButton","cover","coverButton","number","numberButton"], "Property 2": ["default","hover","playing"]},
+      "default": "Property 1=base, Property 2=default",
+      "variantIds": {
+        "Property 1=base, Property 2=default": "403122:36069",
+        "Property 1=base, Property 2=hover": "403122:36081",
+        "Property 1=base, Property 2=playing": "403122:36093",
+        "Property 1=cover, Property 2=default": "403122:36105",
+        "Property 1=cover, Property 2=hover": "403122:36118",
+        "Property 1=cover, Property 2=playing": "403122:36131",
+        "Property 1=number, Property 2=default": "403122:36144",
+        "Property 1=number, Property 2=hover": "403122:36158",
+        "Property 1=number, Property 2=playing": "403122:36172",
+        "Property 1=numberButton, Property 2=default": "403122:36186",
+        "Property 1=baseButton, Property 2=default": "403122:36216",
+        "Property 1=coverButton, Property 2=default": "403122:36240"
+      }
+    },
+    "searchRank": {"id": "403125:83981", "type": "COMPONENT", "page": "音乐业务组件", "size": "244x470"},
+    "homeQuickEntry": {
+      "id": "403125:84295", "type": "COMPONENT_SET", "page": "音乐业务组件", "size": "146x62",
+      "variants": {"type": ["2line","line"]},
+      "default": "type=line",
+      "variantIds": {"type=2line": "403125:84296", "type=line": "403125:84302"}
+    },
+    "playlistHeader": {
+      "id": "403125:84306", "type": "COMPONENT_SET", "page": "音乐业务组件", "size": "400x591",
+      "variants": {"type": ["allDownload","allIssue","allPlay","allPlayBtn","allSongs","allSongsBtn"]}
+    },
+    "person/userCard": {"id": "403125:84414", "type": "COMPONENT", "page": "音乐业务组件", "size": "360x66"},
+    "musicCard": {
+      "id": "403128:73933", "type": "COMPONENT_SET", "page": "音乐业务组件", "size": "see variants",
+      "variants": {"Property 1": ["ablum","popular","radio","ranking","songlist","video"]},
+      "default": "Property 1=ranking",
+      "variantIds": {
+        "Property 1=songlist": "403125:84170",
+        "Property 1=radio": "403125:84186",
+        "Property 1=video": "403125:84205",
+        "Property 1=ablum": "403125:84224",
+        "Property 1=ranking": "403125:84239",
+        "Property 1=popular": "403125:84288"
+      },
+      "variantSizes": {"songlist": "104x152", "radio": "104x152", "video": "160x137", "ablum": "326x130", "ranking": "239x264", "popular": "160x104"}
+    },
+    "personEnter": {
+      "id": "403132:26342", "type": "COMPONENT_SET", "page": "音乐业务组件", "size": "664x112",
+      "variants": {"Property 1": ["book","collect","coupon","dynamic","locol","purchased","ringtone"]},
+      "variantIds": {
+        "Property 1=locol": "403132:26341", "Property 1=collect": "403132:26338", "Property 1=book": "403132:26340",
+        "Property 1=coupon": "403132:26337", "Property 1=purchased": "403132:26339",
+        "Property 1=dynamic": "403132:26336", "Property 1=ringtone": "403132:26335"
+      }
+    },
+    "音乐导航栏": {"id": "403142:41875", "type": "COMPONENT", "page": "音乐业务组件", "size": "328x56"},
+    "miniPlayer": {"id": "403142:41575", "type": "COMPONENT", "page": "音乐业务组件", "size": "328x48"},
+    "BottomNavigationBar": {
+      "id": "403142:41961", "type": "COMPONENT_SET", "page": "音乐业务组件", "size": "see variants",
+      "variants": {"Property 1": ["barAndMiniPlayer","default","miniPlayer"]},
+      "default": "Property 1=miniPlayer",
+      "variantIds": {"Property 1=default": "403142:41960", "Property 1=barAndMiniPlayer": "403142:41959", "Property 1=miniPlayer": "403142:41958"},
+      "variantSizes": {"default": "360x104", "barAndMiniPlayer": "360x160", "miniPlayer": "360x96"}
+    },
+    "MusicSearchAppBar": {"id": "403142:79549", "type": "COMPONENT", "page": "音乐业务组件", "size": "360x132"},
+    "Status bar": {
+      "id": "146972:163967", "type": "COMPONENT_SET", "page": "业务组件 & 规范", "size": "360x40",
+      "variants": {"场景": ["默认 Default","中屏 Medium","大屏 Expanded","占位 Blank"]},
+      "default": "场景=默认 Default",
+      "variantIds": {
+        "场景=默认 Default": "146972:163968",
+        "场景=中屏 Medium": "265339:182839",
+        "场景=大屏 Expanded": "265339:182882",
+        "场景=占位 Blank": "155940:206170"
+      },
+      "note": "所有 app bar 都不自带 Status bar，页面顶部必须额外插入此组件(index 0)"
+    }
+  },
+  "fillOnDemand": "其余 ~400 个组件未列入基线 cache。当 AI 需要某个未映射组件时,用 scripts/refresh-components.js 扫描其所在 page,把结果 merge 回本文件 componentsByName。"
+}

@@ -1,0 +1,21 @@
+# 只保留基线 UIKit-AI 的 cache，其他 fileKey 副本的 cache 不进仓库
+cache/*
+!cache/ycv5kX0fZzvUMv8UvPngkQ.json
+!cache/ycv5kX0fZzvUMv8UvPngkQ-icons.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 日志/临时
+*.log
+*.tmp
+node_modules/
